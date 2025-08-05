@@ -1,0 +1,406 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+  <!-- EF Runtime content -->
+  <edmx:Runtime>
+    <!-- SSDL content -->
+    <edmx:StorageModels>
+    <Schema Namespace="GPASModel.Store" Provider="Oracle.ManagedDataAccess.Client" ProviderManifestToken="12.2" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+        <EntityType Name="ATESD_APPLICATION_CONFIG">
+          <Key>
+            <PropertyRef Name="ATESD_APPLICATION_CONFIG_ID" />
+          </Key>
+          <Property Name="ATESD_APPLICATION_CONFIG_ID" Type="number" Precision="16" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+          <Property Name="NAME" Type="varchar2" MaxLength="100" />
+          <Property Name="VALUE" Type="varchar2" MaxLength="4000" />
+          <Property Name="STATUS" Type="varchar2" MaxLength="1" />
+          <Property Name="CREATED_BY" Type="varchar2" MaxLength="50" Nullable="false" />
+          <Property Name="CREATED_DATE" Type="date" Nullable="false" />
+          <Property Name="LAST_UPDATED_BY" Type="varchar2" MaxLength="50" Nullable="false" />
+          <Property Name="LAST_UPDATED_DATE" Type="date" Nullable="false" />
+        </EntityType>
+        <EntityType Name="ATESD_APPLICATION_LOG">
+          <Key>
+            <PropertyRef Name="ATESD_APPLICATION_LOG_ID" />
+          </Key>
+          <Property Name="ATESD_APPLICATION_LOG_ID" Type="number" Precision="16" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+          <Property Name="ENVELOPE_ID" Type="varchar2" MaxLength="36" />
+          <Property Name="MESSAGE" Type="varchar2" MaxLength="4000" />
+          <Property Name="SOURCE" Type="varchar2" MaxLength="50" />
+          <Property Name="STACK_TRACE" Type="varchar2" MaxLength="4000" />
+          <Property Name="REQ_METHOD" Type="varchar2" MaxLength="200" />
+          <Property Name="CREATED_BY" Type="varchar2" MaxLength="50" />
+          <Property Name="CREATED_DATE" Type="date" Nullable="false" />
+          <Property Name="LAST_UPDATED_BY" Type="varchar2" MaxLength="50" />
+          <Property Name="LAST_UPDATED_DATE" Type="date" Nullable="false" />
+        </EntityType>
+        <EntityType Name="ATESD_APPLICATION_XML">
+          <Key>
+            <PropertyRef Name="ATESD_APPLICATION_XML_ID" />
+          </Key>
+          <Property Name="ATESD_APPLICATION_XML_ID" Type="number" Precision="16" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+          <Property Name="ENVELOPE_ID" Type="varchar2" MaxLength="36" Nullable="false" />
+          <Property Name="XML_FILE" Type="blob" />
+          <Property Name="GDOT_DISTRICT" Type="varchar2" MaxLength="100" />
+          <Property Name="SCHOOL_NAME" Type="varchar2" MaxLength="200" />
+          <Property Name="EMAIL" Type="varchar2" MaxLength="100" />
+          <Property Name="CREATED_BY" Type="varchar2" MaxLength="50" Nullable="false" />
+          <Property Name="CREATED_DATE" Type="date" Nullable="false" />
+          <Property Name="LAST_UPDATED_BY" Type="varchar2" MaxLength="50" Nullable="false" />
+          <Property Name="LAST_UPDATED_DATE" Type="date" Nullable="false" />
+        </EntityType>
+        <EntityType Name="ATESD_PERMIT_ENVELOP_RECIPIENT">
+          <Key>
+            <PropertyRef Name="ATESD_PERMIT_ENVELOP_RECPNT_ID" />
+          </Key>
+          <Property Name="ATESD_PERMIT_ENVELOP_RECPNT_ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+          <Property Name="ATESD_PERMIT_ENVELOPE_ID" Type="number" Precision="38" Scale="0" Nullable="false" />
+          <Property Name="ENVELOPE_RECIPIENT_ID" Type="varchar2" MaxLength="36" Nullable="false" />
+          <Property Name="ENVELOPE_ID" Type="varchar2" MaxLength="36" Nullable="false" />
+          <Property Name="RECIPIENT_TYPE" Type="varchar2" MaxLength="50" Nullable="false" />
+          <Property Name="RECIPIENT_NAME" Type="varchar2" MaxLength="100" Nullable="false" />
+          <Property Name="RECIPIENT_EMAIL" Type="varchar2" MaxLength="100" Nullable="false" />
+          <Property Name="RECIPIENT_ROLE" Type="varchar2" MaxLength="100" />
+          <Property Name="RECEIVED_DATE" Type="varchar2" MaxLength="50" />
+          <Property Name="STATUS" Type="varchar2" MaxLength="50" />
+          <Property Name="SIGNED_DATE" Type="varchar2" MaxLength="50" />
+          <Property Name="DECLINED_DATE" Type="varchar2" MaxLength="50" />
+          <Property Name="DECLINED_REASON" Type="varchar2" MaxLength="500" />
+          <Property Name="SIGNING_ORDER" Type="varchar2" MaxLength="2" />
+          <Property Name="CREATED_BY" Type="varchar2" MaxLength="50" Nullable="false" />
+          <Property Name="CREATED_DATE" Type="date" Nullable="false" />
+          <Property Name="LAST_UPDATED_BY" Type="varchar2" MaxLength="50" Nullable="false" />
+          <Property Name="LAST_UPDATED_DATE" Type="date" Nullable="false" />
+        </EntityType>
+        <EntityType Name="ATESD_PERMIT_ENVELOPE">
+          <Key>
+            <PropertyRef Name="ATESD_PERMIT_ENVELOPE_ID" />
+          </Key>
+          <Property Name="ATESD_PERMIT_ENVELOPE_ID" Type="number" Precision="38" Scale="0" Nullable="false" StoreGeneratedPattern="Identity" />
+          <Property Name="ENVELOPE_ID" Type="varchar2" MaxLength="36" Nullable="false" />
+          <Property Name="GDOT_PERMIT_NO" Type="varchar2" MaxLength="50" />
+          <Property Name="SCHOOL_NAME" Type="varchar2" MaxLength="200" Nullable="false" />
+          <Property Name="SCHOOL_PHONE" Type="varchar2" MaxLength="12" />
+          <Property Name="GOVT_AUTHORITY" Type="varchar2" MaxLength="200" />
+          <Property Name="GOVT_AUTHORITY_PHONE" Type="varchar2" MaxLength="12" />
+          <Property Name="ADDRESS" Type="varchar2" MaxLength="500" />
+          <Property Name="CITY_STATE" Type="varchar2" MaxLength="100" />
+          <Property Name="ZIP_CODE" Type="varchar2" MaxLength="20" />
+          <Property Name="STATE_HIGHWAY_NUMBER" Type="varchar2" MaxLength="50" />
+          <Property Name="US_HIGHWAY_NUMBER" Type="varchar2" MaxLength="50" />
+          <Property Name="CITY_LIMITS" Type="varchar2" MaxLength="50" />
+          <Property Name="COUNTY" Type="varchar2" MaxLength="50" />
+          <Property Name="PERMIT_REQUEST_DATE" Type="date" />
+          <Property Name="PERMIT_APPROVAL_DATE" Type="varchar2" MaxLength="50" />
+          <Property Name="GDOT_DISTRICT" Type="varchar2" MaxLength="100" />
+          <Property Name="GDOT_ST_HIGHWAY_NUMBER" Type="varchar2" MaxLength="50" />
+          <Property Name="GDOT_LOCAL_ROAD" Type="varchar2" MaxLength="100" />
+          <Property Name="GDOT_MILEPOST_NO" Type="varchar2" MaxLength="50" />
+          <Property Name="GDOT_COUNTY" Type="varchar2" MaxLength="50" />
+          <Property Name="COLLABORATION_FIELD" Type="varchar2" MaxLength="4000" />
+          <Property Name="PERMIT_CREATE_DATE" Type="varchar2" MaxLength="50" Nullable="false" />
+          <Property Name="WORKFLOW_BEGIN_DATE" Type="varchar2" MaxLength="50" />
+          <Property Name="IS_INITAL_WORKFLOW_EMAIL_SENT" Type="varchar2" MaxLength="1" />
+          <Property Name="INITIAL_WORKFLOW_EMAIL_SUBJECT" Type="varchar2" MaxLength="100" />
+          <Property Name="VOIDED_BY" Type="varchar2" MaxLength="100" />
+          <Property Name="VOIDED_REASON" Type="varchar2" MaxLength="500" />
+          <Property Name="ENVELOPE_STATUS" Type="varchar2" MaxLength="100" />
+          <Property Name="CREATED_BY" Type="varchar2" MaxLength="50" Nullable="false" />
+          <Property Name="CREATED_DATE" Type="date" Nullable="false" />
+          <Property Name="LAST_UPDATED_BY" Type="varchar2" MaxLength="50" Nullable="false" />
+          <Property Name="LAST_UPDATED_DATE" Type="date" Nullable="false" />
+        </EntityType>
+        <Association Name="ATESD_PERMIT_ENVELOP_RCPNT_FK2">
+          <End Role="ATESD_PERMIT_ENVELOPE" Type="Self.ATESD_PERMIT_ENVELOPE" Multiplicity="1" />
+          <End Role="ATESD_PERMIT_ENVELOP_RECIPIENT" Type="Self.ATESD_PERMIT_ENVELOP_RECIPIENT" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="ATESD_PERMIT_ENVELOPE">
+              <PropertyRef Name="ATESD_PERMIT_ENVELOPE_ID" />
+            </Principal>
+            <Dependent Role="ATESD_PERMIT_ENVELOP_RECIPIENT">
+              <PropertyRef Name="ATESD_PERMIT_ENVELOPE_ID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <EntityContainer Name="GPASModelStoreContainer">
+          <EntitySet Name="ATESD_APPLICATION_CONFIG" EntityType="Self.ATESD_APPLICATION_CONFIG" Schema="PERMIT_ATESD" store:Type="Tables" />
+          <EntitySet Name="ATESD_APPLICATION_LOG" EntityType="Self.ATESD_APPLICATION_LOG" Schema="PERMIT_ATESD" store:Type="Tables" />
+          <EntitySet Name="ATESD_APPLICATION_XML" EntityType="Self.ATESD_APPLICATION_XML" Schema="PERMIT_ATESD" store:Type="Tables" />
+          <EntitySet Name="ATESD_PERMIT_ENVELOP_RECIPIENT" EntityType="Self.ATESD_PERMIT_ENVELOP_RECIPIENT" Schema="PERMIT_ATESD" store:Type="Tables" />
+          <EntitySet Name="ATESD_PERMIT_ENVELOPE" EntityType="Self.ATESD_PERMIT_ENVELOPE" Schema="PERMIT_ATESD" store:Type="Tables" />
+          <AssociationSet Name="ATESD_PERMIT_ENVELOP_RCPNT_FK2" Association="Self.ATESD_PERMIT_ENVELOP_RCPNT_FK2">
+            <End Role="ATESD_PERMIT_ENVELOPE" EntitySet="ATESD_PERMIT_ENVELOPE" />
+            <End Role="ATESD_PERMIT_ENVELOP_RECIPIENT" EntitySet="ATESD_PERMIT_ENVELOP_RECIPIENT" />
+          </AssociationSet>
+        </EntityContainer>
+      </Schema></edmx:StorageModels>
+    <!-- CSDL content -->
+    <edmx:ConceptualModels>
+      <Schema Namespace="GPASModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+        <EntityContainer Name="GPASEntities" annotation:LazyLoadingEnabled="true">
+          <EntitySet Name="ATESD_APPLICATION_CONFIG" EntityType="GPASModel.ATESD_APPLICATION_CONFIG" />
+          <EntitySet Name="ATESD_PERMIT_ENVELOP_RECIPIENT" EntityType="GPASModel.ATESD_PERMIT_ENVELOP_RECIPIENT" />
+          <EntitySet Name="ATESD_APPLICATION_LOG" EntityType="GPASModel.ATESD_APPLICATION_LOG" />
+          <EntitySet Name="ATESD_APPLICATION_XML" EntityType="GPASModel.ATESD_APPLICATION_XML" />
+          <EntitySet Name="ATESD_PERMIT_ENVELOPE" EntityType="GPASModel.ATESD_PERMIT_ENVELOPE" />
+          <AssociationSet Name="ATESD_PERMIT_ENVELOP_RCPNT_FK2" Association="GPASModel.ATESD_PERMIT_ENVELOP_RCPNT_FK2">
+            <End Role="ATESD_PERMIT_ENVELOPE" EntitySet="ATESD_PERMIT_ENVELOPE" />
+            <End Role="ATESD_PERMIT_ENVELOP_RECIPIENT" EntitySet="ATESD_PERMIT_ENVELOP_RECIPIENT" />
+          </AssociationSet>
+        </EntityContainer>
+        <EntityType Name="ATESD_APPLICATION_CONFIG">
+          <Key>
+            <PropertyRef Name="ATESD_APPLICATION_CONFIG_ID" />
+          </Key>
+          <Property Name="ATESD_APPLICATION_CONFIG_ID" Type="Int64" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="NAME" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="VALUE" Type="String" MaxLength="4000" FixedLength="false" Unicode="false" />
+          <Property Name="STATUS" Type="String" MaxLength="1" FixedLength="false" Unicode="false" />
+          <Property Name="CREATED_BY" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="CREATED_DATE" Type="DateTime" Nullable="false" />
+          <Property Name="LAST_UPDATED_BY" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="LAST_UPDATED_DATE" Type="DateTime" Nullable="false" />
+        </EntityType>
+        <EntityType Name="ATESD_PERMIT_ENVELOP_RECIPIENT">
+          <Key>
+            <PropertyRef Name="ATESD_PERMIT_ENVELOP_RECPNT_ID" />
+          </Key>
+          <Property Name="ATESD_PERMIT_ENVELOP_RECPNT_ID" Type="Decimal" Nullable="false" Precision="38" Scale="0" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="ATESD_PERMIT_ENVELOPE_ID" Type="Decimal" Nullable="false" Precision="38" Scale="0" />
+          <Property Name="ENVELOPE_RECIPIENT_ID" Type="String" Nullable="false" MaxLength="36" FixedLength="false" Unicode="false" />
+          <Property Name="ENVELOPE_ID" Type="String" Nullable="false" MaxLength="36" FixedLength="false" Unicode="false" />
+          <Property Name="RECIPIENT_TYPE" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="RECIPIENT_NAME" Type="String" Nullable="false" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="RECIPIENT_EMAIL" Type="String" Nullable="false" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="RECIPIENT_ROLE" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="RECEIVED_DATE" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="STATUS" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="SIGNED_DATE" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="DECLINED_DATE" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="DECLINED_REASON" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="SIGNING_ORDER" Type="String" MaxLength="2" FixedLength="false" Unicode="false" />
+          <Property Name="CREATED_BY" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="CREATED_DATE" Type="DateTime" Nullable="false" />
+          <Property Name="LAST_UPDATED_BY" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="LAST_UPDATED_DATE" Type="DateTime" Nullable="false" />
+          <NavigationProperty Name="ATESD_PERMIT_ENVELOPE" Relationship="GPASModel.ATESD_PERMIT_ENVELOP_RCPNT_FK2" FromRole="ATESD_PERMIT_ENVELOP_RECIPIENT" ToRole="ATESD_PERMIT_ENVELOPE" />
+        </EntityType>
+        <EntityType Name="ATESD_APPLICATION_LOG">
+          <Key>
+            <PropertyRef Name="ATESD_APPLICATION_LOG_ID" />
+          </Key>
+          <Property Name="ATESD_APPLICATION_LOG_ID" Type="Int64" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="ENVELOPE_ID" Type="String" MaxLength="36" FixedLength="false" Unicode="false" />
+          <Property Name="MESSAGE" Type="String" MaxLength="4000" FixedLength="false" Unicode="false" />
+          <Property Name="SOURCE" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="STACK_TRACE" Type="String" MaxLength="4000" FixedLength="false" Unicode="false" />
+          <Property Name="REQ_METHOD" Type="String" MaxLength="200" FixedLength="false" Unicode="false" />
+          <Property Name="CREATED_BY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="CREATED_DATE" Type="DateTime" Nullable="false" />
+          <Property Name="LAST_UPDATED_BY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="LAST_UPDATED_DATE" Type="DateTime" Nullable="false" />
+        </EntityType>
+        <EntityType Name="ATESD_APPLICATION_XML">
+          <Key>
+            <PropertyRef Name="ATESD_APPLICATION_XML_ID" />
+          </Key>
+          <Property Name="ATESD_APPLICATION_XML_ID" Type="Int64" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="ENVELOPE_ID" Type="String" Nullable="false" MaxLength="36" FixedLength="false" Unicode="false" />
+          <Property Name="XML_FILE" Type="Binary" MaxLength="Max" FixedLength="false" />
+          <Property Name="GDOT_DISTRICT" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="SCHOOL_NAME" Type="String" MaxLength="200" FixedLength="false" Unicode="false" />
+          <Property Name="EMAIL" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="CREATED_BY" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="CREATED_DATE" Type="DateTime" Nullable="false" />
+          <Property Name="LAST_UPDATED_BY" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="LAST_UPDATED_DATE" Type="DateTime" Nullable="false" />
+        </EntityType>
+        <EntityType Name="ATESD_PERMIT_ENVELOPE">
+          <Key>
+            <PropertyRef Name="ATESD_PERMIT_ENVELOPE_ID" />
+          </Key>
+          <Property Name="ATESD_PERMIT_ENVELOPE_ID" Type="Decimal" Nullable="false" Precision="38" Scale="0" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="ENVELOPE_ID" Type="String" Nullable="false" MaxLength="36" FixedLength="false" Unicode="false" />
+          <Property Name="GDOT_PERMIT_NO" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="SCHOOL_NAME" Type="String" Nullable="false" MaxLength="200" FixedLength="false" Unicode="false" />
+          <Property Name="SCHOOL_PHONE" Type="String" MaxLength="12" FixedLength="false" Unicode="false" />
+          <Property Name="GOVT_AUTHORITY" Type="String" MaxLength="200" FixedLength="false" Unicode="false" />
+          <Property Name="GOVT_AUTHORITY_PHONE" Type="String" MaxLength="12" FixedLength="false" Unicode="false" />
+          <Property Name="ADDRESS" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="CITY_STATE" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="ZIP_CODE" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+          <Property Name="STATE_HIGHWAY_NUMBER" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="US_HIGHWAY_NUMBER" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="CITY_LIMITS" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="COUNTY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="PERMIT_REQUEST_DATE" Type="DateTime" />
+          <Property Name="PERMIT_APPROVAL_DATE" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="GDOT_DISTRICT" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="GDOT_ST_HIGHWAY_NUMBER" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="GDOT_LOCAL_ROAD" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="GDOT_MILEPOST_NO" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="GDOT_COUNTY" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="COLLABORATION_FIELD" Type="String" MaxLength="4000" FixedLength="false" Unicode="false" />
+          <Property Name="PERMIT_CREATE_DATE" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="WORKFLOW_BEGIN_DATE" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="IS_INITAL_WORKFLOW_EMAIL_SENT" Type="String" MaxLength="1" FixedLength="false" Unicode="false" />
+          <Property Name="INITIAL_WORKFLOW_EMAIL_SUBJECT" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="VOIDED_BY" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="VOIDED_REASON" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="ENVELOPE_STATUS" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="CREATED_BY" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="CREATED_DATE" Type="DateTime" Nullable="false" />
+          <Property Name="LAST_UPDATED_BY" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="LAST_UPDATED_DATE" Type="DateTime" Nullable="false" />
+          <NavigationProperty Name="ATESD_PERMIT_ENVELOP_RECIPIENT" Relationship="GPASModel.ATESD_PERMIT_ENVELOP_RCPNT_FK2" FromRole="ATESD_PERMIT_ENVELOPE" ToRole="ATESD_PERMIT_ENVELOP_RECIPIENT" />
+        </EntityType>
+        <Association Name="ATESD_PERMIT_ENVELOP_RCPNT_FK2">
+          <End Type="GPASModel.ATESD_PERMIT_ENVELOPE" Role="ATESD_PERMIT_ENVELOPE" Multiplicity="1" />
+          <End Type="GPASModel.ATESD_PERMIT_ENVELOP_RECIPIENT" Role="ATESD_PERMIT_ENVELOP_RECIPIENT" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="ATESD_PERMIT_ENVELOPE">
+              <PropertyRef Name="ATESD_PERMIT_ENVELOPE_ID" />
+            </Principal>
+            <Dependent Role="ATESD_PERMIT_ENVELOP_RECIPIENT">
+              <PropertyRef Name="ATESD_PERMIT_ENVELOPE_ID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+      </Schema>
+    </edmx:ConceptualModels>
+    <!-- C-S mapping content -->
+    <edmx:Mappings>
+      <Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+        <EntityContainerMapping StorageEntityContainer="GPASModelStoreContainer" CdmEntityContainer="GPASEntities">
+          <EntitySetMapping Name="ATESD_APPLICATION_CONFIG">
+            <EntityTypeMapping TypeName="GPASModel.ATESD_APPLICATION_CONFIG">
+              <MappingFragment StoreEntitySet="ATESD_APPLICATION_CONFIG">
+                <ScalarProperty Name="LAST_UPDATED_DATE" ColumnName="LAST_UPDATED_DATE" />
+                <ScalarProperty Name="LAST_UPDATED_BY" ColumnName="LAST_UPDATED_BY" />
+                <ScalarProperty Name="CREATED_DATE" ColumnName="CREATED_DATE" />
+                <ScalarProperty Name="CREATED_BY" ColumnName="CREATED_BY" />
+                <ScalarProperty Name="STATUS" ColumnName="STATUS" />
+                <ScalarProperty Name="VALUE" ColumnName="VALUE" />
+                <ScalarProperty Name="NAME" ColumnName="NAME" />
+                <ScalarProperty Name="ATESD_APPLICATION_CONFIG_ID" ColumnName="ATESD_APPLICATION_CONFIG_ID" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="ATESD_PERMIT_ENVELOP_RECIPIENT">
+            <EntityTypeMapping TypeName="GPASModel.ATESD_PERMIT_ENVELOP_RECIPIENT">
+              <MappingFragment StoreEntitySet="ATESD_PERMIT_ENVELOP_RECIPIENT">
+                <ScalarProperty Name="LAST_UPDATED_DATE" ColumnName="LAST_UPDATED_DATE" />
+                <ScalarProperty Name="LAST_UPDATED_BY" ColumnName="LAST_UPDATED_BY" />
+                <ScalarProperty Name="CREATED_DATE" ColumnName="CREATED_DATE" />
+                <ScalarProperty Name="CREATED_BY" ColumnName="CREATED_BY" />
+                <ScalarProperty Name="SIGNING_ORDER" ColumnName="SIGNING_ORDER" />
+                <ScalarProperty Name="DECLINED_REASON" ColumnName="DECLINED_REASON" />
+                <ScalarProperty Name="DECLINED_DATE" ColumnName="DECLINED_DATE" />
+                <ScalarProperty Name="SIGNED_DATE" ColumnName="SIGNED_DATE" />
+                <ScalarProperty Name="STATUS" ColumnName="STATUS" />
+                <ScalarProperty Name="RECEIVED_DATE" ColumnName="RECEIVED_DATE" />
+                <ScalarProperty Name="RECIPIENT_ROLE" ColumnName="RECIPIENT_ROLE" />
+                <ScalarProperty Name="RECIPIENT_EMAIL" ColumnName="RECIPIENT_EMAIL" />
+                <ScalarProperty Name="RECIPIENT_NAME" ColumnName="RECIPIENT_NAME" />
+                <ScalarProperty Name="RECIPIENT_TYPE" ColumnName="RECIPIENT_TYPE" />
+                <ScalarProperty Name="ENVELOPE_ID" ColumnName="ENVELOPE_ID" />
+                <ScalarProperty Name="ENVELOPE_RECIPIENT_ID" ColumnName="ENVELOPE_RECIPIENT_ID" />
+                <ScalarProperty Name="ATESD_PERMIT_ENVELOPE_ID" ColumnName="ATESD_PERMIT_ENVELOPE_ID" />
+                <ScalarProperty Name="ATESD_PERMIT_ENVELOP_RECPNT_ID" ColumnName="ATESD_PERMIT_ENVELOP_RECPNT_ID" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="ATESD_APPLICATION_LOG">
+            <EntityTypeMapping TypeName="GPASModel.ATESD_APPLICATION_LOG">
+              <MappingFragment StoreEntitySet="ATESD_APPLICATION_LOG">
+                <ScalarProperty Name="LAST_UPDATED_DATE" ColumnName="LAST_UPDATED_DATE" />
+                <ScalarProperty Name="LAST_UPDATED_BY" ColumnName="LAST_UPDATED_BY" />
+                <ScalarProperty Name="CREATED_DATE" ColumnName="CREATED_DATE" />
+                <ScalarProperty Name="CREATED_BY" ColumnName="CREATED_BY" />
+                <ScalarProperty Name="REQ_METHOD" ColumnName="REQ_METHOD" />
+                <ScalarProperty Name="STACK_TRACE" ColumnName="STACK_TRACE" />
+                <ScalarProperty Name="SOURCE" ColumnName="SOURCE" />
+                <ScalarProperty Name="MESSAGE" ColumnName="MESSAGE" />
+                <ScalarProperty Name="ENVELOPE_ID" ColumnName="ENVELOPE_ID" />
+                <ScalarProperty Name="ATESD_APPLICATION_LOG_ID" ColumnName="ATESD_APPLICATION_LOG_ID" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="ATESD_APPLICATION_XML">
+            <EntityTypeMapping TypeName="GPASModel.ATESD_APPLICATION_XML">
+              <MappingFragment StoreEntitySet="ATESD_APPLICATION_XML">
+                <ScalarProperty Name="LAST_UPDATED_DATE" ColumnName="LAST_UPDATED_DATE" />
+                <ScalarProperty Name="LAST_UPDATED_BY" ColumnName="LAST_UPDATED_BY" />
+                <ScalarProperty Name="CREATED_DATE" ColumnName="CREATED_DATE" />
+                <ScalarProperty Name="CREATED_BY" ColumnName="CREATED_BY" />
+                <ScalarProperty Name="EMAIL" ColumnName="EMAIL" />
+                <ScalarProperty Name="SCHOOL_NAME" ColumnName="SCHOOL_NAME" />
+                <ScalarProperty Name="GDOT_DISTRICT" ColumnName="GDOT_DISTRICT" />
+                <ScalarProperty Name="XML_FILE" ColumnName="XML_FILE" />
+                <ScalarProperty Name="ENVELOPE_ID" ColumnName="ENVELOPE_ID" />
+                <ScalarProperty Name="ATESD_APPLICATION_XML_ID" ColumnName="ATESD_APPLICATION_XML_ID" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="ATESD_PERMIT_ENVELOPE">
+            <EntityTypeMapping TypeName="GPASModel.ATESD_PERMIT_ENVELOPE">
+              <MappingFragment StoreEntitySet="ATESD_PERMIT_ENVELOPE">
+                <ScalarProperty Name="LAST_UPDATED_DATE" ColumnName="LAST_UPDATED_DATE" />
+                <ScalarProperty Name="LAST_UPDATED_BY" ColumnName="LAST_UPDATED_BY" />
+                <ScalarProperty Name="CREATED_DATE" ColumnName="CREATED_DATE" />
+                <ScalarProperty Name="CREATED_BY" ColumnName="CREATED_BY" />
+                <ScalarProperty Name="ENVELOPE_STATUS" ColumnName="ENVELOPE_STATUS" />
+                <ScalarProperty Name="VOIDED_REASON" ColumnName="VOIDED_REASON" />
+                <ScalarProperty Name="VOIDED_BY" ColumnName="VOIDED_BY" />
+                <ScalarProperty Name="INITIAL_WORKFLOW_EMAIL_SUBJECT" ColumnName="INITIAL_WORKFLOW_EMAIL_SUBJECT" />
+                <ScalarProperty Name="IS_INITAL_WORKFLOW_EMAIL_SENT" ColumnName="IS_INITAL_WORKFLOW_EMAIL_SENT" />
+                <ScalarProperty Name="WORKFLOW_BEGIN_DATE" ColumnName="WORKFLOW_BEGIN_DATE" />
+                <ScalarProperty Name="PERMIT_CREATE_DATE" ColumnName="PERMIT_CREATE_DATE" />
+                <ScalarProperty Name="COLLABORATION_FIELD" ColumnName="COLLABORATION_FIELD" />
+                <ScalarProperty Name="GDOT_COUNTY" ColumnName="GDOT_COUNTY" />
+                <ScalarProperty Name="GDOT_MILEPOST_NO" ColumnName="GDOT_MILEPOST_NO" />
+                <ScalarProperty Name="GDOT_LOCAL_ROAD" ColumnName="GDOT_LOCAL_ROAD" />
+                <ScalarProperty Name="GDOT_ST_HIGHWAY_NUMBER" ColumnName="GDOT_ST_HIGHWAY_NUMBER" />
+                <ScalarProperty Name="GDOT_DISTRICT" ColumnName="GDOT_DISTRICT" />
+                <ScalarProperty Name="PERMIT_APPROVAL_DATE" ColumnName="PERMIT_APPROVAL_DATE" />
+                <ScalarProperty Name="PERMIT_REQUEST_DATE" ColumnName="PERMIT_REQUEST_DATE" />
+                <ScalarProperty Name="COUNTY" ColumnName="COUNTY" />
+                <ScalarProperty Name="CITY_LIMITS" ColumnName="CITY_LIMITS" />
+                <ScalarProperty Name="US_HIGHWAY_NUMBER" ColumnName="US_HIGHWAY_NUMBER" />
+                <ScalarProperty Name="STATE_HIGHWAY_NUMBER" ColumnName="STATE_HIGHWAY_NUMBER" />
+                <ScalarProperty Name="ZIP_CODE" ColumnName="ZIP_CODE" />
+                <ScalarProperty Name="CITY_STATE" ColumnName="CITY_STATE" />
+                <ScalarProperty Name="ADDRESS" ColumnName="ADDRESS" />
+                <ScalarProperty Name="GOVT_AUTHORITY_PHONE" ColumnName="GOVT_AUTHORITY_PHONE" />
+                <ScalarProperty Name="GOVT_AUTHORITY" ColumnName="GOVT_AUTHORITY" />
+                <ScalarProperty Name="SCHOOL_PHONE" ColumnName="SCHOOL_PHONE" />
+                <ScalarProperty Name="SCHOOL_NAME" ColumnName="SCHOOL_NAME" />
+                <ScalarProperty Name="GDOT_PERMIT_NO" ColumnName="GDOT_PERMIT_NO" />
+                <ScalarProperty Name="ENVELOPE_ID" ColumnName="ENVELOPE_ID" />
+                <ScalarProperty Name="ATESD_PERMIT_ENVELOPE_ID" ColumnName="ATESD_PERMIT_ENVELOPE_ID" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+        </EntityContainerMapping>
+      </Mapping>
+    </edmx:Mappings>
+  </edmx:Runtime>
+  <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <Connection>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="MetadataArtifactProcessing" Value="EmbedInOutputAssembly" />
+      </DesignerInfoPropertySet>
+    </Connection>
+    <Options>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="ValidateOnBuild" Value="true" />
+        <DesignerProperty Name="EnablePluralization" Value="false" />
+        <DesignerProperty Name="IncludeForeignKeysInModel" Value="true" />
+        <DesignerProperty Name="UseLegacyProvider" Value="false" />
+        <DesignerProperty Name="CodeGenerationStrategy" Value="None" />
+      </DesignerInfoPropertySet>
+    </Options>
+    <!-- Diagram content (shape and connector positions) -->
+    <Diagrams></Diagrams>
+  </Designer>
+</edmx:Edmx>

@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DocuSignEnvelopeInformation
+	xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns="http://www.docusign.net/API/3.0">
+	<EnvelopeStatus>
+		<RecipientStatuses>
+			<RecipientStatus>
+				<Type>Signer</Type>
+				<Email>Catsvendor1@outlook.com</Email>
+				<UserName>Cats Vendor 1</UserName>
+				<RoutingOrder>1</RoutingOrder>
+				<Sent>2023-02-08T17:10:30.2</Sent>
+				<Delivered>2023-02-08T17:11:11.027</Delivered>
+				<Signed>2023-02-08T17:11:15.293</Signed>
+				<DeclineReason xsi:nil="true" />
+				<Status>Completed</Status>
+				<RecipientIPAddress>73.237.225.182</RecipientIPAddress>
+				<CustomFields />
+				<TabStatuses>
+					<TabStatus>
+						<TabType>SignHere</TabType>
+						<Status>Signed</Status>
+						<XPosition>265</XPosition>
+						<YPosition>123</YPosition>
+						<TabLabel>Signature 05404f42-905f-4279-9fd8-d824bbfd65a5</TabLabel>
+						<TabName>SignHere</TabName>
+						<TabValue />
+						<DocumentID>1</DocumentID>
+						<PageNumber>1</PageNumber>
+					</TabStatus>
+				</TabStatuses>
+				<AccountStatus>Active</AccountStatus>
+				<RecipientId>71997c36-5756-4488-895e-57e04da245bd</RecipientId>
+			</RecipientStatus>
+			<RecipientStatus>
+				<Type>Signer</Type>
+				<Email>catscommissioner@dot.ga.gov</Email>
+				<UserName>Russell R McMurry</UserName>
+				<RoutingOrder>230</RoutingOrder>
+				<Sent>2023-02-08T17:11:17.697</Sent>
+				<DeclineReason xsi:nil="true" />
+				<AutoRespondedReason>smtp; 550 #5.1.0 Address rejected.</AutoRespondedReason>
+				<Status>AutoResponded</Status>
+				<RecipientIPAddress />
+				<ClientUserId>CATS Commissioner</ClientUserId>
+				<CustomFields />
+				<TabStatuses>
+					<TabStatus>
+						<TabType>SignHere</TabType>
+						<Status>Active</Status>
+						<XPosition>1058</XPosition>
+						<YPosition>250</YPosition>
+						<TabLabel>Signature a4668dfb-3346-4778-a8c2-2e60df071d3c</TabLabel>
+						<TabName>SignHere</TabName>
+						<TabValue />
+						<DocumentID>1</DocumentID>
+						<PageNumber>1</PageNumber>
+					</TabStatus>
+					<TabStatus>
+						<TabType>DateSigned</TabType>
+						<Status>Active</Status>
+						<XPosition>1013</XPosition>
+						<YPosition>423</YPosition>
+						<TabLabel>Date Signed 50552aa4-3557-47a2-8e5d-bbd8af2bdec2</TabLabel>
+						<TabName>DateSigned</TabName>
+						<TabValue />
+						<DocumentID>1</DocumentID>
+						<PageNumber>1</PageNumber>
+					</TabStatus>
+				</TabStatuses>
+				<AccountStatus>Active</AccountStatus>
+				<RecipientId>1e651c8f-7890-4ef4-b0fb-468514163c4a</RecipientId>
+			</RecipientStatus>
+			<RecipientStatus>
+				<Type>Signer</Type>
+				<Email>catstreasurerattest@dot.ga.gov</Email>
+				<UserName>Angela O. Whitworth</UserName>
+				<RoutingOrder>250</RoutingOrder>
+				<DeclineReason xsi:nil="true" />
+				<Status>Created</Status>
+				<RecipientIPAddress />
+				<ClientUserId>CATS Treasurer Attestation</ClientUserId>
+				<CustomFields />
+				<TabStatuses>
+					<TabStatus>
+						<TabType>SignHere</TabType>
+						<Status>Active</Status>
+						<XPosition>1294</XPosition>
+						<YPosition>431</YPosition>
+						<TabLabel>Signature 4c0f4418-ae84-4f10-9162-b3252d2ca207</TabLabel>
+						<TabName>SignHere</TabName>
+						<TabValue />
+						<DocumentID>1</DocumentID>
+						<PageNumber>1</PageNumber>
+					</TabStatus>
+				</TabStatuses>
+				<AccountStatus>Active</AccountStatus>
+				<RecipientId>ab47fad4-58a6-4657-b9aa-e2c59c1daf58</RecipientId>
+			</RecipientStatus>
+		</RecipientStatuses>
+		<TimeGenerated>2023-02-08T17:11:38.5229696</TimeGenerated>
+		<EnvelopeID>1a6c7d81-5d1f-4c5c-bbff-ba1ff5f63f8f</EnvelopeID>
+		<Subject>48400-020-IADFN2300063/CITY OF ATLANTA</Subject>
+		<UserName>GDOT Admin Dev</UserName>
+		<Email>djagga@dot.ga.gov</Email>
+		<Status>Sent</Status>
+		<Created>2023-02-08T17:09:40.703</Created>
+		<Sent>2023-02-08T17:11:17.9</Sent>
+		<ACStatus>Original</ACStatus>
+		<ACStatusDate>2023-02-08T17:09:40.703</ACStatusDate>
+		<ACHolder>GDOT Admin Dev</ACHolder>
+		<ACHolderEmail>djagga@dot.ga.gov</ACHolderEmail>
+		<ACHolderLocation>DocuSign</ACHolderLocation>
+		<SigningLocation>Online</SigningLocation>
+		<SenderIPAddress>143.100.53.12 </SenderIPAddress>
+		<EnvelopePDFHash />
+		<CustomFields>
+			<CustomField>
+				<Name>templateUsageRestriction</Name>
+				<Show>False</Show>
+				<Required>False</Required>
+				<Value>allOptions</Value>
+			</CustomField>
+			<CustomField>
+				<Name>ApplicationName</Name>
+				<Show>False</Show>
+				<Required>False</Required>
+				<Value>CATS</Value>
+			</CustomField>
+			<CustomField>
+				<Name>AccountId</Name>
+				<Show>false</Show>
+				<Required>false</Required>
+				<Value>1157530</Value>
+				<CustomFieldType>Text</CustomFieldType>
+			</CustomField>
+			<CustomField>
+				<Name>AccountName</Name>
+				<Show>false</Show>
+				<Required>false</Required>
+				<Value>GDOT</Value>
+				<CustomFieldType>Text</CustomFieldType>
+			</CustomField>
+			<CustomField>
+				<Name>AccountSite</Name>
+				<Show>false</Show>
+				<Required>false</Required>
+				<Value>demo</Value>
+				<CustomFieldType>Text</CustomFieldType>
+			</CustomField>
+		</CustomFields>
+		<AutoNavigation>true</AutoNavigation>
+		<EnvelopeIdStamping>true</EnvelopeIdStamping>
+		<AuthoritativeCopy>false</AuthoritativeCopy>
+		<DocumentStatuses>
+			<DocumentStatus>
+				<ID>1</ID>
+				<Name>Speed Zone Workflows V6.0.pdf</Name>
+				<TemplateName />
+				<Sequence>1</Sequence>
+			</DocumentStatus>
+		</DocumentStatuses>
+	</EnvelopeStatus>
+</DocuSignEnvelopeInformation>

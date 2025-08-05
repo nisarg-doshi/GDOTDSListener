@@ -1,0 +1,114 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="GPASModelStoreContainer" CdmEntityContainer="GPASEntities">
+    <EntitySetMapping Name="ATESD_APPLICATION_CONFIG">
+      <EntityTypeMapping TypeName="GPASModel.ATESD_APPLICATION_CONFIG">
+        <MappingFragment StoreEntitySet="ATESD_APPLICATION_CONFIG">
+          <ScalarProperty Name="LAST_UPDATED_DATE" ColumnName="LAST_UPDATED_DATE" />
+          <ScalarProperty Name="LAST_UPDATED_BY" ColumnName="LAST_UPDATED_BY" />
+          <ScalarProperty Name="CREATED_DATE" ColumnName="CREATED_DATE" />
+          <ScalarProperty Name="CREATED_BY" ColumnName="CREATED_BY" />
+          <ScalarProperty Name="STATUS" ColumnName="STATUS" />
+          <ScalarProperty Name="VALUE" ColumnName="VALUE" />
+          <ScalarProperty Name="NAME" ColumnName="NAME" />
+          <ScalarProperty Name="ATESD_APPLICATION_CONFIG_ID" ColumnName="ATESD_APPLICATION_CONFIG_ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ATESD_PERMIT_ENVELOP_RECIPIENT">
+      <EntityTypeMapping TypeName="GPASModel.ATESD_PERMIT_ENVELOP_RECIPIENT">
+        <MappingFragment StoreEntitySet="ATESD_PERMIT_ENVELOP_RECIPIENT">
+          <ScalarProperty Name="LAST_UPDATED_DATE" ColumnName="LAST_UPDATED_DATE" />
+          <ScalarProperty Name="LAST_UPDATED_BY" ColumnName="LAST_UPDATED_BY" />
+          <ScalarProperty Name="CREATED_DATE" ColumnName="CREATED_DATE" />
+          <ScalarProperty Name="CREATED_BY" ColumnName="CREATED_BY" />
+          <ScalarProperty Name="SIGNING_ORDER" ColumnName="SIGNING_ORDER" />
+          <ScalarProperty Name="DECLINED_REASON" ColumnName="DECLINED_REASON" />
+          <ScalarProperty Name="DECLINED_DATE" ColumnName="DECLINED_DATE" />
+          <ScalarProperty Name="SIGNED_DATE" ColumnName="SIGNED_DATE" />
+          <ScalarProperty Name="STATUS" ColumnName="STATUS" />
+          <ScalarProperty Name="RECEIVED_DATE" ColumnName="RECEIVED_DATE" />
+          <ScalarProperty Name="RECIPIENT_ROLE" ColumnName="RECIPIENT_ROLE" />
+          <ScalarProperty Name="RECIPIENT_EMAIL" ColumnName="RECIPIENT_EMAIL" />
+          <ScalarProperty Name="RECIPIENT_NAME" ColumnName="RECIPIENT_NAME" />
+          <ScalarProperty Name="RECIPIENT_TYPE" ColumnName="RECIPIENT_TYPE" />
+          <ScalarProperty Name="ENVELOPE_ID" ColumnName="ENVELOPE_ID" />
+          <ScalarProperty Name="ENVELOPE_RECIPIENT_ID" ColumnName="ENVELOPE_RECIPIENT_ID" />
+          <ScalarProperty Name="ATESD_PERMIT_ENVELOPE_ID" ColumnName="ATESD_PERMIT_ENVELOPE_ID" />
+          <ScalarProperty Name="ATESD_PERMIT_ENVELOP_RECPNT_ID" ColumnName="ATESD_PERMIT_ENVELOP_RECPNT_ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ATESD_APPLICATION_LOG">
+      <EntityTypeMapping TypeName="GPASModel.ATESD_APPLICATION_LOG">
+        <MappingFragment StoreEntitySet="ATESD_APPLICATION_LOG">
+          <ScalarProperty Name="LAST_UPDATED_DATE" ColumnName="LAST_UPDATED_DATE" />
+          <ScalarProperty Name="LAST_UPDATED_BY" ColumnName="LAST_UPDATED_BY" />
+          <ScalarProperty Name="CREATED_DATE" ColumnName="CREATED_DATE" />
+          <ScalarProperty Name="CREATED_BY" ColumnName="CREATED_BY" />
+          <ScalarProperty Name="REQ_METHOD" ColumnName="REQ_METHOD" />
+          <ScalarProperty Name="STACK_TRACE" ColumnName="STACK_TRACE" />
+          <ScalarProperty Name="SOURCE" ColumnName="SOURCE" />
+          <ScalarProperty Name="MESSAGE" ColumnName="MESSAGE" />
+          <ScalarProperty Name="ENVELOPE_ID" ColumnName="ENVELOPE_ID" />
+          <ScalarProperty Name="ATESD_APPLICATION_LOG_ID" ColumnName="ATESD_APPLICATION_LOG_ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ATESD_APPLICATION_XML">
+      <EntityTypeMapping TypeName="GPASModel.ATESD_APPLICATION_XML">
+        <MappingFragment StoreEntitySet="ATESD_APPLICATION_XML">
+          <ScalarProperty Name="LAST_UPDATED_DATE" ColumnName="LAST_UPDATED_DATE" />
+          <ScalarProperty Name="LAST_UPDATED_BY" ColumnName="LAST_UPDATED_BY" />
+          <ScalarProperty Name="CREATED_DATE" ColumnName="CREATED_DATE" />
+          <ScalarProperty Name="CREATED_BY" ColumnName="CREATED_BY" />
+          <ScalarProperty Name="EMAIL" ColumnName="EMAIL" />
+          <ScalarProperty Name="SCHOOL_NAME" ColumnName="SCHOOL_NAME" />
+          <ScalarProperty Name="GDOT_DISTRICT" ColumnName="GDOT_DISTRICT" />
+          <ScalarProperty Name="XML_FILE" ColumnName="XML_FILE" />
+          <ScalarProperty Name="ENVELOPE_ID" ColumnName="ENVELOPE_ID" />
+          <ScalarProperty Name="ATESD_APPLICATION_XML_ID" ColumnName="ATESD_APPLICATION_XML_ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ATESD_PERMIT_ENVELOPE">
+      <EntityTypeMapping TypeName="GPASModel.ATESD_PERMIT_ENVELOPE">
+        <MappingFragment StoreEntitySet="ATESD_PERMIT_ENVELOPE">
+          <ScalarProperty Name="LAST_UPDATED_DATE" ColumnName="LAST_UPDATED_DATE" />
+          <ScalarProperty Name="LAST_UPDATED_BY" ColumnName="LAST_UPDATED_BY" />
+          <ScalarProperty Name="CREATED_DATE" ColumnName="CREATED_DATE" />
+          <ScalarProperty Name="CREATED_BY" ColumnName="CREATED_BY" />
+          <ScalarProperty Name="ENVELOPE_STATUS" ColumnName="ENVELOPE_STATUS" />
+          <ScalarProperty Name="VOIDED_REASON" ColumnName="VOIDED_REASON" />
+          <ScalarProperty Name="VOIDED_BY" ColumnName="VOIDED_BY" />
+          <ScalarProperty Name="INITIAL_WORKFLOW_EMAIL_SUBJECT" ColumnName="INITIAL_WORKFLOW_EMAIL_SUBJECT" />
+          <ScalarProperty Name="IS_INITAL_WORKFLOW_EMAIL_SENT" ColumnName="IS_INITAL_WORKFLOW_EMAIL_SENT" />
+          <ScalarProperty Name="WORKFLOW_BEGIN_DATE" ColumnName="WORKFLOW_BEGIN_DATE" />
+          <ScalarProperty Name="PERMIT_CREATE_DATE" ColumnName="PERMIT_CREATE_DATE" />
+          <ScalarProperty Name="COLLABORATION_FIELD" ColumnName="COLLABORATION_FIELD" />
+          <ScalarProperty Name="GDOT_COUNTY" ColumnName="GDOT_COUNTY" />
+          <ScalarProperty Name="GDOT_MILEPOST_NO" ColumnName="GDOT_MILEPOST_NO" />
+          <ScalarProperty Name="GDOT_LOCAL_ROAD" ColumnName="GDOT_LOCAL_ROAD" />
+          <ScalarProperty Name="GDOT_ST_HIGHWAY_NUMBER" ColumnName="GDOT_ST_HIGHWAY_NUMBER" />
+          <ScalarProperty Name="GDOT_DISTRICT" ColumnName="GDOT_DISTRICT" />
+          <ScalarProperty Name="PERMIT_APPROVAL_DATE" ColumnName="PERMIT_APPROVAL_DATE" />
+          <ScalarProperty Name="PERMIT_REQUEST_DATE" ColumnName="PERMIT_REQUEST_DATE" />
+          <ScalarProperty Name="COUNTY" ColumnName="COUNTY" />
+          <ScalarProperty Name="CITY_LIMITS" ColumnName="CITY_LIMITS" />
+          <ScalarProperty Name="US_HIGHWAY_NUMBER" ColumnName="US_HIGHWAY_NUMBER" />
+          <ScalarProperty Name="STATE_HIGHWAY_NUMBER" ColumnName="STATE_HIGHWAY_NUMBER" />
+          <ScalarProperty Name="ZIP_CODE" ColumnName="ZIP_CODE" />
+          <ScalarProperty Name="CITY_STATE" ColumnName="CITY_STATE" />
+          <ScalarProperty Name="ADDRESS" ColumnName="ADDRESS" />
+          <ScalarProperty Name="GOVT_AUTHORITY_PHONE" ColumnName="GOVT_AUTHORITY_PHONE" />
+          <ScalarProperty Name="GOVT_AUTHORITY" ColumnName="GOVT_AUTHORITY" />
+          <ScalarProperty Name="SCHOOL_PHONE" ColumnName="SCHOOL_PHONE" />
+          <ScalarProperty Name="SCHOOL_NAME" ColumnName="SCHOOL_NAME" />
+          <ScalarProperty Name="GDOT_PERMIT_NO" ColumnName="GDOT_PERMIT_NO" />
+          <ScalarProperty Name="ENVELOPE_ID" ColumnName="ENVELOPE_ID" />
+          <ScalarProperty Name="ATESD_PERMIT_ENVELOPE_ID" ColumnName="ATESD_PERMIT_ENVELOPE_ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+  </EntityContainerMapping>
+</Mapping>

@@ -1,0 +1,53 @@
+<recipients xmlns="http://www.docusign.com/restapi" xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+  <agents />
+  <carbonCopies />
+  <certifiedDeliveries />
+  <currentRoutingOrder>2</currentRoutingOrder>
+  <editors />
+  <inPersonSigners />
+  <intermediaries />
+  <recipientCount>3</recipientCount>
+  <signers>
+    <signer>
+      <deliveredDateTime>2015-10-06T16:37:57.7830000Z</deliveredDateTime>
+      <recipientId>1</recipientId>
+      <recipientIdGuid>59caefa7-965b-4c7f-b366-e9e2d7855367</recipientIdGuid>
+      <requireIdLookup>false</requireIdLookup>
+      <routingOrder>1</routingOrder>
+      <signedDateTime>2015-10-06T16:38:05.4270000Z</signedDateTime>
+      <status>completed</status>
+      <userId>ce2d0154-5d56-419a-beb8-b7c33f8aeed6</userId>
+      <email>mallelarama@gmail.com</email>
+      <name>Vendor 1</name>
+      <isBulkRecipient>false</isBulkRecipient>
+      <signInEachLocation>false</signInEachLocation>
+    </signer>
+    <signer>
+      <deliveredDateTime>2015-10-06T16:44:40.2070000Z</deliveredDateTime>
+      <recipientId>2</recipientId>
+      <recipientIdGuid>6b0b7a35-9a7b-4025-9e37-faa12e09bc45</recipientIdGuid>
+      <requireIdLookup>false</requireIdLookup>
+      <routingOrder>2</routingOrder>
+      <signedDateTime>2015-10-06T16:44:45.2900000Z</signedDateTime>
+      <status>completed</status>
+      <userId>72934875-f5f5-4789-9c89-1bc1093024b5</userId>
+      <email>mallelarama+oad2@gmail.com</email>
+      <name>oad updated</name>
+      <isBulkRecipient>false</isBulkRecipient>
+      <signInEachLocation>false</signInEachLocation>
+    </signer>
+    <signer>
+      <embeddedRecipientStartURL>START_AT_DOCUSIGN</embeddedRecipientStartURL>
+      <recipientId>3</recipientId>
+      <recipientIdGuid>f92952dc-549a-440d-80f0-475ff6aa70a1</recipientIdGuid>
+      <requireIdLookup>false</requireIdLookup>
+      <routingOrder>2</routingOrder>
+      <status>sent</status>
+      <userId>7d052a0b-2e75-4df7-b180-edd79471ae42</userId>
+      <email>mallelarama+chief2@gmail.com</email>
+      <name>rama chief</name>
+      <isBulkRecipient>false</isBulkRecipient>
+      <signInEachLocation>false</signInEachLocation>
+    </signer>
+  </signers>
+</recipients>

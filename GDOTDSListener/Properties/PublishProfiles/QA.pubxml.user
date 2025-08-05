@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+This file is used by the publish/package process of your Web project. You can customize the behavior of this process
+by editing this MSBuild file. In order to learn more about this please visit https://go.microsoft.com/fwlink/?LinkID=208121. 
+-->
+<Project>
+  <PropertyGroup>
+    <_PublishTargetUrl>C:\Users\rmallela\Source\Repos\GDOT.DocuSign.Listener.dev2\GDOTDSListener\GDOTDSListener\bin\app.publish\</_PublishTargetUrl>
+    <History>True|2024-04-24T19:22:55.2325503Z;</History>
+    <LastFailureDetails />
+  </PropertyGroup>
+  <ItemGroup>
+    <File Include="bin/ActionMailer.Net.dll">
+      <publishTime>08/05/2012 16:14:18</publishTime>
+    </File>
+    <File Include="bin/ActionMailer.Net.Mvc.dll">
+      <publishTime>08/05/2012 16:14:18</publishTime>
+    </File>
+    <File Include="bin/ActionMailer.Net.Mvc.pdb">
+      <publishTime>08/05/2012 16:14:18</publishTime>
+    </File>
+    <File Include="bin/ActionMailer.Net.pdb">
+      <publishTime>08/05/2012 16:14:18</publishTime>
+    </File>
+    <File Include="bin/EntityFramework.dll">
+      <publishTime>04/16/2020 16:38:42</publishTime>
+    </File>
+    <File Include="bin/EntityFramework.SqlServer.dll">
+      <publishTime>04/16/2020 16:38:56</publishTime>
+    </File>
+    <File Include="bin/GDOTDSListener.dll">
+      <publishTime>04/24/2024 15:22:53</publishTime>
+    </File>
+    <File Include="bin/GDOTDSListener.pdb">
+      <publishTime>04/24/2024 15:22:53</publishTime>
+    </File>
+    <File Include="bin/Microsoft.Web.Infrastructure.dll">
+      <publishTime>07/25/2012 07:48:56</publishTime>
+    </File>
+    <File Include="bin/Microsoft.Web.Mvc.FixedDisplayModes.dll">
+      <publishTime>09/14/2012 11:06:22</publishTime>
+    </File>
+    <File Include="bin/Newtonsoft.Json.dll">
+      <publishTime>01/11/2015 14:54:52</publishTime>
+    </File>
+    <File Include="bin/Oracle.ManagedDataAccess.dll">
+      <publishTime>03/26/2020 15:11:58</publishTime>
+    </File>
+    <File Include="bin/Oracle.ManagedDataAccess.EntityFramework.dll">
+      <publishTime>03/26/2020 15:12:02</publishTime>
+    </File>
+    <File Include="bin/System.Net.Http.Formatting.dll">
+      <publishTime>05/07/2013 09:09:16</publishTime>
+    </File>
+    <File Include="bin/System.Web.Helpers.dll">
+      <publishTime>05/07/2013 09:09:18</publishTime>
+    </File>
+    <File Include="bin/System.Web.Http.dll">
+      <publishTime>05/07/2013 09:09:16</publishTime>
+    </File>
+    <File Include="bin/System.Web.Http.WebHost.dll">
+      <publishTime>05/07/2013 09:09:18</publishTime>
+    </File>
+    <File Include="bin/System.Web.Mvc.dll">
+      <publishTime>05/07/2013 09:09:14</publishTime>
+    </File>
+    <File Include="bin/System.Web.Razor.dll">
+      <publishTime>05/20/2013 04:04:52</publishTime>
+    </File>
+    <File Include="bin/System.Web.WebPages.Deployment.dll">
+      <publishTime>05/07/2013 09:09:18</publishTime>
+    </File>
+    <File Include="bin/System.Web.WebPages.dll">
+      <publishTime>05/07/2013 09:09:18</publishTime>
+    </File>
+    <File Include="bin/System.Web.WebPages.Razor.dll">
+      <publishTime>05/07/2013 09:09:18</publishTime>
+    </File>
+    <File Include="bin/XMLFiles/DocuSignTest_Applicant_Received.xml">
+      <publishTime>04/24/2024 15:22:25</publishTime>
+    </File>
+    <File Include="Global.asax">
+      <publishTime>04/24/2024 15:22:24</publishTime>
+    </File>
+    <File Include="Models/ATESDModel.edmx.diagram">
+      <publishTime>04/24/2024 15:22:24</publishTime>
+    </File>
+    <File Include="packages.config">
+      <publishTime>04/24/2024 15:22:25</publishTime>
+    </File>
+    <File Include="Views/Home/Index.cshtml">
+      <publishTime>04/24/2024 15:22:25</publishTime>
+    </File>
+    <File Include="Views/Mail/FailedEmail.html.cshtml">
+      <publishTime>04/24/2024 15:22:25</publishTime>
+    </File>
+    <File Include="Views/Mail/ProcessedEmail.html.cshtml">
+      <publishTime>04/24/2024 15:22:25</publishTime>
+    </File>
+    <File Include="Views/Receiver/Index.cshtml">
+      <publishTime>04/24/2024 15:22:25</publishTime>
+    </File>
+    <File Include="Views/Receiver/ProcessFailedRequests.cshtml">
+      <publishTime>04/24/2024 15:22:25</publishTime>
+    </File>
+    <File Include="Views/Receiver/test.cshtml">
+      <publishTime>04/24/2024 15:22:25</publishTime>
+    </File>
+    <File Include="Views/Test/Index.cshtml">
+      <publishTime>04/24/2024 15:22:25</publishTime>
+    </File>
+    <File Include="Views/Test/Mail.cshtml">
+      <publishTime>04/24/2024 15:22:25</publishTime>
+    </File>
+    <File Include="Views/Web.config">
+      <publishTime>04/24/2024 15:22:25</publishTime>
+    </File>
+    <File Include="Web.config">
+      <publishTime>04/24/2024 15:22:54</publishTime>
+    </File>
+    <File Include="XMLFiles/DocuSignTest_Applicant_NotFinished.xml">
+      <publishTime>04/24/2024 15:22:25</publishTime>
+    </File>
+    <File Include="XMLFiles/DocuSignTest_Applicant_Received.xml">
+      <publishTime>04/24/2024 15:22:25</publishTime>
+    </File>
+    <File Include="XMLFiles/DocuSignTest_Applicant_SUbmit.xml">
+      <publishTime>04/24/2024 15:22:25</publishTime>
+    </File>
+    <File Include="XMLFiles/DocuSignTest_Applicant_Submitted.xml">
+      <publishTime>04/24/2024 15:22:25</publishTime>
+    </File>
+    <File Include="XMLFiles/DocuSignTest_DPE_Approve.xml">
+      <publishTime>04/24/2024 15:22:25</publishTime>
+    </File>
+    <File Include="XMLFiles/DocuSignTest_DPE_Approved.xml">
+      <publishTime>04/24/2024 15:22:25</publishTime>
+    </File>
+    <File Include="XMLFiles/DocuSignTest_DPE_Decline.xml">
+      <publishTime>04/24/2024 15:22:25</publishTime>
+    </File>
+    <File Include="XMLFiles/DocuSignTest_DTE_Declined.xml">
+      <publishTime>04/24/2024 15:22:25</publishTime>
+    </File>
+    <File Include="XMLFiles/DocuSignTest_DTE_Signed.xml">
+      <publishTime>04/24/2024 15:22:25</publishTime>
+    </File>
+    <File Include="XMLFiles/DocuSignTest_V2.xml">
+      <publishTime>04/24/2024 15:22:25</publishTime>
+    </File>
+    <File Include="XMLFiles/XMLFile1.xml">
+      <publishTime>04/24/2024 15:22:25</publishTime>
+    </File>
+    <File Include="XMLFiles/XMLFile2.xml">
+      <publishTime>04/24/2024 15:22:25</publishTime>
+    </File>
+    <File Include="XMLFiles/XMLFile3.xml">
+      <publishTime>04/24/2024 15:22:25</publishTime>
+    </File>
+  </ItemGroup>
+</Project>

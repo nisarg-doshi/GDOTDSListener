@@ -1,0 +1,656 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DocuSignEnvelopeInformation
+	xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns="http://www.docusign.net/API/3.0">
+	<EnvelopeStatus>
+		<RecipientStatuses>
+			<RecipientStatus>
+				<Type>Signer</Type>
+				<Email>deep2480+sub@gmail.com</Email>
+				<UserName>Daves Creek Elementary</UserName>
+				<RoutingOrder>1</RoutingOrder>
+				<Sent>2023-02-01T11:11:02.303</Sent>
+				<Delivered>2023-02-01T11:13:57.303</Delivered>
+				<Signed>2023-02-01T11:14:14.19</Signed>
+				<DeclineReason xsi:nil="true" />
+				<Status>Completed</Status>
+				<RecipientIPAddress>143.100.55.13</RecipientIPAddress>
+				<CustomFields>
+					<CustomField />
+					<CustomField />
+					<CustomField />
+				</CustomFields>
+				<TabStatuses>
+					<TabStatus>
+						<TabType>Custom</TabType>
+						<Status>Active</Status>
+						<XPosition>120</XPosition>
+						<YPosition>710</YPosition>
+						<TabLabel>txtUSHighwayNo</TabLabel>
+						<TabName>Enter US highway number here.</TabName>
+						<TabValue />
+						<DocumentID>1</DocumentID>
+						<PageNumber>1</PageNumber>
+						<OriginalValue />
+						<ValidationPattern />
+						<CustomTabType>Text</CustomTabType>
+					</TabStatus>
+					<TabStatus>
+						<TabType>Custom</TabType>
+						<Status>Signed</Status>
+						<XPosition>47</XPosition>
+						<YPosition>193</YPosition>
+						<TabLabel>lblGDOTDistrict</TabLabel>
+						<TabName />
+						<TabValue>GDOT District:</TabValue>
+						<DocumentID>1</DocumentID>
+						<PageNumber>1</PageNumber>
+						<OriginalValue>GDOT District:</OriginalValue>
+						<ValidationPattern />
+						<CustomTabType>Text</CustomTabType>
+					</TabStatus>
+					<TabStatus>
+						<TabType>Custom</TabType>
+						<Status>Signed</Status>
+						<XPosition>222</XPosition>
+						<YPosition>193</YPosition>
+						<TabLabel>ddlGDOTDistricts</TabLabel>
+						<TabName>District 1 (Gainesville);District 2 (Tennille);District 3 (Thomaston);District 4 (Tifton);District 5 (Jesup);District 6 (Cartersville);District 7 (Chamblee)</TabName>
+						<TabValue>District 1 (Gainesville)</TabValue>
+						<DocumentID>1</DocumentID>
+						<PageNumber>1</PageNumber>
+						<OriginalValue />
+						<ListValues>1;2;3;4;5;6;7</ListValues>
+						<ListSelectedValue>1</ListSelectedValue>
+						<CustomTabType>List</CustomTabType>
+					</TabStatus>
+					<TabStatus>
+						<TabType>Custom</TabType>
+						<Status>Signed</Status>
+						<XPosition>1004</XPosition>
+						<YPosition>464</YPosition>
+						<TabLabel>txtSchoolPhone</TabLabel>
+						<TabName>Enter valid phone number here.</TabName>
+						<TabValue>454-898-9698</TabValue>
+						<DocumentID>1</DocumentID>
+						<PageNumber>1</PageNumber>
+						<OriginalValue />
+						<ValidationPattern>^(\+\d{1,2}\s)?\(?\d{3}\)?[\s.-]\d{3}[\s.-]\d{4}$</ValidationPattern>
+						<CustomTabType>Text</CustomTabType>
+					</TabStatus>
+					<TabStatus>
+						<TabType>Custom</TabType>
+						<Status>Signed</Status>
+						<XPosition>358</XPosition>
+						<YPosition>462</YPosition>
+						<TabLabel>txtSchoolName</TabLabel>
+						<TabName>Enter School Name Here.</TabName>
+						<TabValue>Daves Creek Elementary</TabValue>
+						<DocumentID>1</DocumentID>
+						<PageNumber>1</PageNumber>
+						<OriginalValue />
+						<ValidationPattern />
+						<CustomTabType>Text</CustomTabType>
+					</TabStatus>
+					<TabStatus>
+						<TabType>Custom</TabType>
+						<Status>Signed</Status>
+						<XPosition>1006</XPosition>
+						<YPosition>527</YPosition>
+						<TabLabel>txtGovtAuthPhone</TabLabel>
+						<TabName>Enter valid phone number here.</TabName>
+						<TabValue>457-898-9696</TabValue>
+						<DocumentID>1</DocumentID>
+						<PageNumber>1</PageNumber>
+						<OriginalValue />
+						<ValidationPattern>^(\+\d{1,2}\s)?\(?\d{3}\)?[\s.-]\d{3}[\s.-]\d{4}$</ValidationPattern>
+						<CustomTabType>Text</CustomTabType>
+					</TabStatus>
+					<TabStatus>
+						<TabType>Custom</TabType>
+						<Status>Signed</Status>
+						<XPosition>147</XPosition>
+						<YPosition>597</YPosition>
+						<TabLabel>txtAddress</TabLabel>
+						<TabName>Enter Address here.</TabName>
+						<TabValue>1234 Atlanta Rd</TabValue>
+						<DocumentID>1</DocumentID>
+						<PageNumber>1</PageNumber>
+						<OriginalValue />
+						<ValidationPattern />
+						<CustomTabType>Text</CustomTabType>
+					</TabStatus>
+					<TabStatus>
+						<TabType>Custom</TabType>
+						<Status>Signed</Status>
+						<XPosition>739</XPosition>
+						<YPosition>600</YPosition>
+						<TabLabel>txtCityState</TabLabel>
+						<TabName>Enter City and State here.</TabName>
+						<TabValue>Cumming GA</TabValue>
+						<DocumentID>1</DocumentID>
+						<PageNumber>1</PageNumber>
+						<OriginalValue />
+						<ValidationPattern />
+						<CustomTabType>Text</CustomTabType>
+					</TabStatus>
+					<TabStatus>
+						<TabType>Custom</TabType>
+						<Status>Signed</Status>
+						<XPosition>1054</XPosition>
+						<YPosition>602</YPosition>
+						<TabLabel>txtZipCode</TabLabel>
+						<TabName>Enter zip code here.</TabName>
+						<TabValue>30041</TabValue>
+						<DocumentID>1</DocumentID>
+						<PageNumber>1</PageNumber>
+						<OriginalValue />
+						<ValidationPattern />
+						<CustomTabType>ZIP5</CustomTabType>
+					</TabStatus>
+					<TabStatus>
+						<TabType>Custom</TabType>
+						<Status>Signed</Status>
+						<XPosition>147</XPosition>
+						<YPosition>531</YPosition>
+						<TabLabel>txtGovtAuth</TabLabel>
+						<TabName>Enter School Name Here.</TabName>
+						<TabValue>City Of Cumming</TabValue>
+						<DocumentID>1</DocumentID>
+						<PageNumber>1</PageNumber>
+						<OriginalValue />
+						<ValidationPattern />
+						<CustomTabType>Text</CustomTabType>
+					</TabStatus>
+					<TabStatus>
+						<TabType>SignerAttachment</TabType>
+						<Status>Signed</Status>
+						<XPosition>995</XPosition>
+						<YPosition>972</YPosition>
+						<TabLabel>Attachments</TabLabel>
+						<TabName>Attach supporting document before submitting.</TabName>
+						<TabValue />
+						<DocumentID>1</DocumentID>
+						<PageNumber>1</PageNumber>
+					</TabStatus>
+					<TabStatus>
+						<TabType>Custom</TabType>
+						<Status>Signed</Status>
+						<XPosition>581</XPosition>
+						<YPosition>706</YPosition>
+						<TabLabel>txtCityLimits</TabLabel>
+						<TabName>Enter the name of city here.</TabName>
+						<TabValue>Cumming</TabValue>
+						<DocumentID>1</DocumentID>
+						<PageNumber>1</PageNumber>
+						<OriginalValue />
+						<ValidationPattern />
+						<CustomTabType>Text</CustomTabType>
+					</TabStatus>
+					<TabStatus>
+						<TabType>Custom</TabType>
+						<Status>Signed</Status>
+						<XPosition>912</XPosition>
+						<YPosition>706</YPosition>
+						<TabLabel>txtCounty</TabLabel>
+						<TabName>Enter the name of the county here.</TabName>
+						<TabValue>Forsyth</TabValue>
+						<DocumentID>1</DocumentID>
+						<PageNumber>1</PageNumber>
+						<OriginalValue />
+						<ValidationPattern />
+						<CustomTabType>Text</CustomTabType>
+					</TabStatus>
+					<TabStatus>
+						<TabType>Custom</TabType>
+						<Status>Signed</Status>
+						<XPosition>518</XPosition>
+						<YPosition>900</YPosition>
+						<TabLabel>txtPermitReqDate</TabLabel>
+						<TabName />
+						<TabValue>01/31/2023</TabValue>
+						<DocumentID>1</DocumentID>
+						<PageNumber>1</PageNumber>
+						<OriginalValue />
+						<ValidationPattern>^(|by DocuSign)((|0)[1-9]|1[0-2])/((|0)[1-9]|[1-2][0-9]|3[0-1])/[0-9]{4}$</ValidationPattern>
+						<CustomTabType>Date</CustomTabType>
+					</TabStatus>
+					<TabStatus>
+						<TabType>Custom</TabType>
+						<Status>Signed</Status>
+						<XPosition>87</XPosition>
+						<YPosition>79</YPosition>
+						<TabLabel>txtCollaboration</TabLabel>
+						<TabName>Use this field for collaboration.</TabName>
+						<TabValue>Please change the Highway Number to 234</TabValue>
+						<DocumentID>2</DocumentID>
+						<PageNumber>1</PageNumber>
+						<OriginalValue />
+						<ValidationPattern />
+						<CustomTabType>Text</CustomTabType>
+					</TabStatus>
+					<TabStatus>
+						<TabType>InitialHere</TabType>
+						<Status>Signed</Status>
+						<XPosition>1209</XPosition>
+						<YPosition>100</YPosition>
+						<TabName>7ffe541c-5799-4cea-8597-9de9fe1f26f3</TabName>
+						<TabValue>MarkupText</TabValue>
+						<DocumentID>2</DocumentID>
+						<PageNumber>1</PageNumber>
+					</TabStatus>
+					<TabStatus>
+						<TabType>Custom</TabType>
+						<Status>Signed</Status>
+						<XPosition>737</XPosition>
+						<YPosition>664</YPosition>
+						<TabLabel>txtStateHighwayNo</TabLabel>
+						<TabName>Enter state highway number here.</TabName>
+						<TabValue>234</TabValue>
+						<DocumentID>1</DocumentID>
+						<PageNumber>1</PageNumber>
+						<OriginalValue />
+						<ValidationPattern />
+						<CustomTabType>Text</CustomTabType>
+					</TabStatus>
+					<TabStatus>
+						<TabType>InitialHere</TabType>
+						<Status>Signed</Status>
+						<XPosition>1226</XPosition>
+						<YPosition>671</YPosition>
+						<TabName>ed1cceff-3132-4c64-a9ad-f3d7c4192efa</TabName>
+						<TabValue>MarkupText</TabValue>
+						<DocumentID>1</DocumentID>
+						<PageNumber>1</PageNumber>
+					</TabStatus>
+				</TabStatuses>
+				<RecipientAttachment>
+					<Attachment>
+						<Data>PEZvcm1EYXRhPjx4ZmRmPjxmaWVsZHM+PGZpZWxkIG5hbWU9InR4dFVTSGlnaHdheU5vIj48dmFsdWU+PC92YWx1ZT48L2ZpZWxkPjxmaWVsZCBuYW1lPSJsYmxHRE9URGlzdHJpY3QiPjx2YWx1ZT5HRE9UIERpc3RyaWN0OjwvdmFsdWU+PC9maWVsZD48ZmllbGQgbmFtZT0iZGRsR2RvdERpc3RyaWN0cyI+PHZhbHVlPkRpc3RyaWN0IDEgKEdhaW5lc3ZpbGxlKTwvdmFsdWU+PC9maWVsZD48ZmllbGQgbmFtZT0idHh0U2Nob29sUGhvbmUiPjx2YWx1ZT40NTQtODk4LTk2OTg8L3ZhbHVlPjwvZmllbGQ+PGZpZWxkIG5hbWU9InR4dFNjaG9vbE5hbWUiPjx2YWx1ZT5EYXZlcyBDcmVlayBFbGVtZW50YXJ5PC92YWx1ZT48L2ZpZWxkPjxmaWVsZCBuYW1lPSJ0eHRHb3Z0QXV0aFBob25lIj48dmFsdWU+NDU3LTg5OC05Njk2PC92YWx1ZT48L2ZpZWxkPjxmaWVsZCBuYW1lPSJ0eHRBZGRyZXNzIj48dmFsdWU+MTIzNCBBdGxhbnRhIFJkPC92YWx1ZT48L2ZpZWxkPjxmaWVsZCBuYW1lPSJ0eHRDaXR5U3RhdGUiPjx2YWx1ZT5DdW1taW5nIEdBPC92YWx1ZT48L2ZpZWxkPjxmaWVsZCBuYW1lPSJ0eHRaaXBDb2RlIj48dmFsdWU+MzAwNDE8L3ZhbHVlPjwvZmllbGQ+PGZpZWxkIG5hbWU9InR4dEdvdnRBdXRoIj48dmFsdWU+Q2l0eSBPZiBDdW1taW5nPC92YWx1ZT48L2ZpZWxkPjxmaWVsZCBuYW1lPSJ0eHRDaXR5TGltaXRzIj48dmFsdWU+Q3VtbWluZzwvdmFsdWU+PC9maWVsZD48ZmllbGQgbmFtZT0idHh0Q291bnR5Ij48dmFsdWU+Rm9yc3l0aDwvdmFsdWU+PC9maWVsZD48ZmllbGQgbmFtZT0idHh0UGVybWl0UmVxRGF0ZSI+PHZhbHVlPjAxLzMxLzIwMjM8L3ZhbHVlPjwvZmllbGQ+PGZpZWxkIG5hbWU9InR4dENvbGxhYm9yYXRpb24iPjx2YWx1ZT5QbGVhc2UgY2hhbmdlIHRoZSBIaWdod2F5IE51bWJlciB0byAyMzQ8L3ZhbHVlPjwvZmllbGQ+PGZpZWxkIG5hbWU9InR4dFN0YXRlSGlnaHdheU5vIj48dmFsdWU+MjM0PC92YWx1ZT48L2ZpZWxkPjwvZmllbGRzPjwveGZkZj48L0Zvcm1EYXRhPg==</Data>
+						<Label>DSXForm</Label>
+					</Attachment>
+				</RecipientAttachment>
+				<AccountStatus>Active</AccountStatus>
+				<EsignAgreementInformation>
+					<AccountEsignId>38b39060-4013-4e59-a237-198aa1bd8519</AccountEsignId>
+					<UserEsignId>c03b39d6-00c9-4811-b998-c59aaa9a37fe</UserEsignId>
+					<AgreementDate>2023-02-01T11:13:57.287</AgreementDate>
+				</EsignAgreementInformation>
+				<FormData>
+					<xfdf>
+						<fields>
+							<field name="txtUSHighwayNo">
+								<value />
+							</field>
+							<field name="lblGDOTDistrict">
+								<value>GDOT District:</value>
+							</field>
+							<field name="ddlGDOTDistricts">
+								<value>District 1 (Gainesville)</value>
+							</field>
+							<field name="txtSchoolPhone">
+								<value>454-898-9698</value>
+							</field>
+							<field name="txtSchoolName">
+								<value>Daves Creek Elementary</value>
+							</field>
+							<field name="txtGovtAuthPhone">
+								<value>457-898-9696</value>
+							</field>
+							<field name="txtAddress">
+								<value>1234 Atlanta Rd</value>
+							</field>
+							<field name="txtCityState">
+								<value>Cumming GA</value>
+							</field>
+							<field name="txtZipCode">
+								<value>30041</value>
+							</field>
+							<field name="txtGovtAuth">
+								<value>City Of Cumming</value>
+							</field>
+							<field name="txtCityLimits">
+								<value>Cumming</value>
+							</field>
+							<field name="txtCounty">
+								<value>Forsyth</value>
+							</field>
+							<field name="txtPermitReqDate">
+								<value>01/31/2023</value>
+							</field>
+							<field name="txtCollaboration">
+								<value>Please change the Highway Number to 234</value>
+							</field>
+							<field name="txtStateHighwayNo">
+								<value>234</value>
+							</field>
+						</fields>
+					</xfdf>
+				</FormData>
+				<RecipientId>ed1cceff-3132-4c64-a9ad-f3d7c4192efa</RecipientId>
+			</RecipientStatus>
+			<RecipientStatus>
+				<Type>Signer</Type>
+				<Email>deep2480+dpe1@gmail.com</Email>
+				<UserName>Omayra Comas</UserName>
+				<RoutingOrder>2</RoutingOrder>
+				<Sent>2023-02-01T11:14:16.94</Sent>
+				<Delivered>2023-02-01T11:16:10.73</Delivered>
+				<Declined>2023-02-01T11:16:23.54</Declined>
+				<DeclineReason>Declining for testing</DeclineReason>
+				<Status>Declined</Status>
+				<RecipientIPAddress>143.100.55.13</RecipientIPAddress>
+				<CustomFields>
+					<CustomField />
+					<CustomField />
+					<CustomField />
+				</CustomFields>
+				<TabStatuses>
+					<TabStatus>
+						<TabType>Decline</TabType>
+						<Status>Active</Status>
+						<XPosition>475</XPosition>
+						<YPosition>1593</YPosition>
+						<TabLabel>btnDecline</TabLabel>
+						<TabName>Decline</TabName>
+						<TabValue />
+						<DocumentID>1</DocumentID>
+						<PageNumber>1</PageNumber>
+						<OriginalValue />
+					</TabStatus>
+					<TabStatus>
+						<TabType>Custom</TabType>
+						<Status>Signed</Status>
+						<XPosition>958</XPosition>
+						<YPosition>198</YPosition>
+						<TabLabel>txtGDOTSTHwy</TabLabel>
+						<TabName>Enter GDOT County here.</TabName>
+						<TabValue>123</TabValue>
+						<DocumentID>1</DocumentID>
+						<PageNumber>1</PageNumber>
+						<OriginalValue />
+						<ValidationPattern />
+						<CustomTabType>Text</CustomTabType>
+					</TabStatus>
+					<TabStatus>
+						<TabType>Custom</TabType>
+						<Status>Signed</Status>
+						<XPosition>956</XPosition>
+						<YPosition>233</YPosition>
+						<TabLabel>txtGDOTLocalRd</TabLabel>
+						<TabName>Enter GDOT County here.</TabName>
+						<TabValue>34</TabValue>
+						<DocumentID>1</DocumentID>
+						<PageNumber>1</PageNumber>
+						<OriginalValue />
+						<ValidationPattern />
+						<CustomTabType>Text</CustomTabType>
+					</TabStatus>
+					<TabStatus>
+						<TabType>Custom</TabType>
+						<Status>Signed</Status>
+						<XPosition>950</XPosition>
+						<YPosition>260</YPosition>
+						<TabLabel>txtGDOTMilePost</TabLabel>
+						<TabName>Enter GDOT County here.</TabName>
+						<TabValue>Test</TabValue>
+						<DocumentID>1</DocumentID>
+						<PageNumber>1</PageNumber>
+						<OriginalValue />
+						<ValidationPattern />
+						<CustomTabType>Text</CustomTabType>
+					</TabStatus>
+					<TabStatus>
+						<TabType>Custom</TabType>
+						<Status>Signed</Status>
+						<XPosition>943</XPosition>
+						<YPosition>316</YPosition>
+						<TabLabel>txtGDOTPermitNo</TabLabel>
+						<TabName>Enter new permit number here.</TabName>
+						<TabValue>1234</TabValue>
+						<DocumentID>1</DocumentID>
+						<PageNumber>1</PageNumber>
+						<OriginalValue />
+						<ValidationPattern />
+						<CustomTabType>Text</CustomTabType>
+					</TabStatus>
+					<TabStatus>
+						<TabType>Custom</TabType>
+						<Status>Signed</Status>
+						<XPosition>941</XPosition>
+						<YPosition>289</YPosition>
+						<TabLabel>txtGDOTCounty</TabLabel>
+						<TabName>Enter GDOT County here.</TabName>
+						<TabValue>Forsyth</TabValue>
+						<DocumentID>1</DocumentID>
+						<PageNumber>1</PageNumber>
+						<OriginalValue />
+						<ValidationPattern />
+						<CustomTabType>Text</CustomTabType>
+					</TabStatus>
+					<TabStatus>
+						<TabType>InitialHere</TabType>
+						<Status>Signed</Status>
+						<XPosition>1226</XPosition>
+						<YPosition>86</YPosition>
+						<TabName>7ffe541c-5799-4cea-8597-9de9fe1f26f3</TabName>
+						<TabValue>MarkupText</TabValue>
+						<DocumentID>2</DocumentID>
+						<PageNumber>1</PageNumber>
+					</TabStatus>
+					<TabStatus>
+						<TabType>InitialHere</TabType>
+						<Status>Active</Status>
+						<XPosition>1209</XPosition>
+						<YPosition>651</YPosition>
+						<TabName>ed1cceff-3132-4c64-a9ad-f3d7c4192efa</TabName>
+						<TabValue>MarkupText</TabValue>
+						<DocumentID>1</DocumentID>
+						<PageNumber>1</PageNumber>
+					</TabStatus>
+				</TabStatuses>
+				<AccountStatus>Active</AccountStatus>
+				<EsignAgreementInformation>
+					<AccountEsignId>38b39060-4013-4e59-a237-198aa1bd8519</AccountEsignId>
+					<UserEsignId>8df5927e-136e-4611-b714-a0852952b563</UserEsignId>
+					<AgreementDate>2023-02-01T09:45:49.67</AgreementDate>
+				</EsignAgreementInformation>
+				<RecipientId>7ffe541c-5799-4cea-8597-9de9fe1f26f3</RecipientId>
+			</RecipientStatus>
+			<RecipientStatus>
+				<Type>Signer</Type>
+				<Email>deep2480+sig@gmail.com</Email>
+				<UserName>Deepak Jagga</UserName>
+				<RoutingOrder>3</RoutingOrder>
+				<DeclineReason xsi:nil="true" />
+				<Status>Created</Status>
+				<RecipientIPAddress />
+				<CustomFields>
+					<CustomField />
+					<CustomField />
+					<CustomField />
+				</CustomFields>
+				<TabStatuses>
+					<TabStatus>
+						<TabType>SignHereOptional</TabType>
+						<Status>Active</Status>
+						<XPosition>258</XPosition>
+						<YPosition>862</YPosition>
+						<TabLabel>sigApplicant</TabLabel>
+						<TabName>Sign Here</TabName>
+						<TabValue />
+						<DocumentID>1</DocumentID>
+						<PageNumber>1</PageNumber>
+						<OriginalValue />
+					</TabStatus>
+					<TabStatus>
+						<TabType>Title</TabType>
+						<Status>Active</Status>
+						<XPosition>170</XPosition>
+						<YPosition>1058</YPosition>
+						<TabLabel>txtAppTitle</TabLabel>
+						<TabName />
+						<TabValue />
+						<DocumentID>1</DocumentID>
+						<PageNumber>1</PageNumber>
+						<OriginalValue />
+					</TabStatus>
+					<TabStatus>
+						<TabType>FullName</TabType>
+						<Status>Active</Status>
+						<XPosition>293</XPosition>
+						<YPosition>1006</YPosition>
+						<TabLabel>txtApplicantSigName</TabLabel>
+						<TabName>FullName</TabName>
+						<TabValue />
+						<DocumentID>1</DocumentID>
+						<PageNumber>1</PageNumber>
+						<OriginalValue />
+					</TabStatus>
+				</TabStatuses>
+				<AccountStatus>Active</AccountStatus>
+				<RecipientId>1c6cfb2b-620c-4833-874e-f37d3421b43a</RecipientId>
+			</RecipientStatus>
+			<RecipientStatus>
+				<Type>Signer</Type>
+				<Email>conditional94717451@placeholder.dsxtr.com</Email>
+				<UserName>District DTE</UserName>
+				<RoutingOrder>4</RoutingOrder>
+				<DeclineReason xsi:nil="true" />
+				<Status>Created</Status>
+				<RecipientIPAddress />
+				<CustomFields>
+					<CustomField />
+					<CustomField />
+					<CustomField />
+				</CustomFields>
+				<TabStatuses>
+					<TabStatus>
+						<TabType>SignHereOptional</TabType>
+						<Status>Active</Status>
+						<XPosition>902</XPosition>
+						<YPosition>1325</YPosition>
+						<TabLabel>Signature a98c2959-31bb-43f6-8298-277d5560bf9f</TabLabel>
+						<TabName>SignHere</TabName>
+						<TabValue />
+						<DocumentID>1</DocumentID>
+						<PageNumber>1</PageNumber>
+						<OriginalValue />
+					</TabStatus>
+					<TabStatus>
+						<TabType>DateSigned</TabType>
+						<Status>Active</Status>
+						<XPosition>472</XPosition>
+						<YPosition>1333</YPosition>
+						<TabLabel>txtDTEDateSigned</TabLabel>
+						<TabName>DateSigned</TabName>
+						<TabValue />
+						<DocumentID>1</DocumentID>
+						<PageNumber>1</PageNumber>
+						<OriginalValue />
+					</TabStatus>
+					<TabStatus>
+						<TabType>FullName</TabType>
+						<Status>Active</Status>
+						<XPosition>891</XPosition>
+						<YPosition>1456</YPosition>
+						<TabLabel>txtDEName</TabLabel>
+						<TabName>FullName</TabName>
+						<TabValue />
+						<DocumentID>1</DocumentID>
+						<PageNumber>1</PageNumber>
+						<OriginalValue />
+					</TabStatus>
+				</TabStatuses>
+				<AccountStatus>Active</AccountStatus>
+				<RecipientId>cb783fef-b43c-4a20-b54b-215e63984f34</RecipientId>
+			</RecipientStatus>
+			<RecipientStatus>
+				<Type>CarbonCopy</Type>
+				<Email>deep2480+SAMS@gmail.com</Email>
+				<UserName>Sharmelda J. Barrow</UserName>
+				<RoutingOrder>5</RoutingOrder>
+				<DeclineReason xsi:nil="true" />
+				<Status>Created</Status>
+				<RecipientIPAddress />
+				<CustomFields>
+					<CustomField />
+					<CustomField />
+					<CustomField />
+				</CustomFields>
+				<AccountStatus>Active</AccountStatus>
+				<RecipientId>d90ede76-4b2d-4347-ab1d-95dca84099cf</RecipientId>
+			</RecipientStatus>
+		</RecipientStatuses>
+		<TimeGenerated>2023-02-01T11:16:44.4960621</TimeGenerated>
+		<EnvelopeID>84d7a63a-426e-4084-9383-e5f1dd3b458a</EnvelopeID>
+		<Subject>ATESD Permit Request For Daves Creek Elementary</Subject>
+		<UserName>GDOT Admin Dev</UserName>
+		<Email>djagga@dot.ga.gov</Email>
+		<Status>Declined</Status>
+		<Created>2023-01-31T15:15:00.19</Created>
+		<Sent>2023-02-01T11:14:17.113</Sent>
+		<Declined>2023-02-01T11:16:23.683</Declined>
+		<ACStatus>Original</ACStatus>
+		<ACStatusDate>2023-01-31T15:15:00.19</ACStatusDate>
+		<ACHolder>GDOT Admin Dev</ACHolder>
+		<ACHolderEmail>djagga@dot.ga.gov</ACHolderEmail>
+		<ACHolderLocation>DocuSign</ACHolderLocation>
+		<SigningLocation>Online</SigningLocation>
+		<SenderIPAddress>143.100.55.13 </SenderIPAddress>
+		<EnvelopePDFHash />
+		<CustomFields>
+			<CustomField>
+				<Name>templateUsageRestriction</Name>
+				<Show>False</Show>
+				<Required>False</Required>
+				<Value>allOptions</Value>
+			</CustomField>
+			<CustomField>
+				<Name>AccountId</Name>
+				<Show>false</Show>
+				<Required>false</Required>
+				<Value>1157530</Value>
+				<CustomFieldType>Text</CustomFieldType>
+			</CustomField>
+			<CustomField>
+				<Name>AccountName</Name>
+				<Show>false</Show>
+				<Required>false</Required>
+				<Value>GDOT</Value>
+				<CustomFieldType>Text</CustomFieldType>
+			</CustomField>
+			<CustomField>
+				<Name>AccountSite</Name>
+				<Show>false</Show>
+				<Required>false</Required>
+				<Value>demo</Value>
+				<CustomFieldType>Text</CustomFieldType>
+			</CustomField>
+		</CustomFields>
+		<AutoNavigation>true</AutoNavigation>
+		<EnvelopeIdStamping>true</EnvelopeIdStamping>
+		<AuthoritativeCopy>false</AuthoritativeCopy>
+		<DocumentStatuses>
+			<DocumentStatus>
+				<ID>1</ID>
+				<Name>GDOT_ATESD_Permit_Application.pdf</Name>
+				<TemplateName>ATESD Permit V2</TemplateName>
+				<Sequence>1</Sequence>
+			</DocumentStatus>
+			<DocumentStatus>
+				<ID>2</ID>
+				<Name>Page2.pdf</Name>
+				<TemplateName>ATESD Permit V2</TemplateName>
+				<Sequence>2</Sequence>
+			</DocumentStatus>
+			<DocumentStatus>
+				<ID>3</ID>
+				<Name>Exhibit A.pdf</Name>
+				<TemplateName />
+				<Sequence>3</Sequence>
+			</DocumentStatus>
+		</DocumentStatuses>
+	</EnvelopeStatus>
+</DocuSignEnvelopeInformation>
